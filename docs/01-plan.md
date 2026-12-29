@@ -6,7 +6,7 @@ The team will build a prototype that traces a potential supply disruption from t
 
 | Milestone  | What the team should be able to show                                            |
 | ---------- | ------------------------------------------------------------------------------- |
-| 3 January  | Run both documents through one integrated workflow and retrieve a cited answer. |
+| 5 January  | Run both documents through one integrated workflow and retrieve a cited answer. |
 | 8 January  | Reproduce the prototype, record test results and identify remaining gaps.       |
 | 11 January | Demonstrate the analysis and explain how the evidence limits the conclusion.    |
 
@@ -32,7 +32,7 @@ Use [03 · Case A](03-cases.md) for the investor scenario and [04 · Technical S
 
 **First handoff.** Share one reviewed relationship and its passage ID as soon as it is ready. Keep PM-2’s extraction, B’s temporary graph and A’s pipeline output separate from the human-reviewed labels.
 
-## Stage 2 · Combine the workflows | 31 December – 3 January
+## Stage 2 · Combine the workflows | 31 December – 5 January
 
 **Shared developer milestone.** A and B run one uninterrupted workflow from the saved documents to the answer. Prioritise the connection between ingestion and retrieval. The comparison with the manually labelled graph starts in Stage 3.
 
@@ -43,14 +43,14 @@ Use [03 · Case A](03-cases.md) for the investor scenario and [04 · Technical S
 | Developer A | Pair with B to connect the ingestion output to the database B queries. Resolve mismatches in IDs, relationship direction, statuses and passage references.         | A can load a clean database from the two saved documents. B can immediately read the resulting relationships and source text.                        |
 | Developer B | Point the existing retrieval and QA workflow at A’s database. Run the development question with A and trace any missing path or citation back to the failing step. | The answer uses A’s automatically extracted data. Both developers can trace its citations to the original passages without manual graph edits.       |
 
-**Joint check on 3 January**
+**Joint check on 5 January**
 
 - [ ] A starts with an empty test database and processes both documents.
 - [ ] B submits the question and cutoff date against that same database.
 - [ ] Together they verify a cross-document path, open both citations and save the commands and output for the next run.
 - [ ] If a step fails, record the first failing step, owner and next fix. Mark integration complete once the full run succeeds.
 
-## Stage 3 · Refinement | 4–6 January
+## Stage 3 · Refinement | 6 January
 
 | Owner       | Work content                                                                                                                                                                          | Confirmation criteria                                                                                                                                               |
 | ----------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
